@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Sentinel Security Workbench</title>
+  <rect width="1024" height="1024" rx="220" fill="#0b0e14"/>
+  <path d="M512 132 810 248v220c0 202-120 338-298 424C334 806 214 670 214 468V248l298-116Z"
+        fill="#17253f" stroke="#3b82f6" stroke-linejoin="round" stroke-width="36"/>
+  <path d="m385 508 86 86 174-192" fill="none" stroke="#f1f5f9" stroke-linecap="round"
+        stroke-linejoin="round" stroke-width="48"/>
+</svg>
