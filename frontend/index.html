@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#e8ecf4" />
+    <title>Sentinel — Security Workbench</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div><strong>sentinel</strong><small>SECURITY WORKBENCH</small></div>
+        </div>
+        <div class="workspace-label">WORKSPACE</div>
+        <nav id="navigation" aria-label="Main navigation"></nav>
+        <div class="sidebar-bottom">
+          <div class="safe-card">
+            <div class="safe-icon">✓</div>
+            <div><strong>Local demo mode</strong><small>Traffic stays on this device</small></div>
+          </div>
+          <button class="nav-link" data-page="settings"><span class="nav-icon">⚙</span><span>Settings</span></button>
+          <div class="version-label">SENTINEL DESKTOP <span>v0.1.0</span></div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>Workbench</span><span class="crumb-separator">/</span><strong id="page-title">Dashboard</strong></div>
+          <div class="top-actions">
+            <span class="connection-state"><span class="live-dot"></span> Local simulator</span>
+            <button id="theme-toggle" class="icon-button" aria-label="Toggle color theme" title="Toggle theme">☼</button>
+            <div class="avatar" aria-label="Local workspace">S</div>
+          </div>
+        </header>
+        <div class="safety-banner"><span class="shield">◆</span><span><strong>LOCAL-ONLY SAFETY MODE</strong> — No external hosts, scanning, or network replay. Demo traffic is synthetic.</span></div>
+        <section id="page-content" class="page-content" aria-live="polite"></section>
+      </main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js"></script>
+  </body>
+</html>
